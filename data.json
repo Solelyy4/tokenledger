@@ -1,14 +1,14 @@
 {
- "masa": "2026-12-01 23:54:02 WIB",
- "masa_ringkas": "23:54:02",
+ "masa": "2026-12-02 00:09:24 WIB",
+ "masa_ringkas": "00:09:24",
  "ringkas": {
   "token_hari": 0,
-  "token_7": 2736,
+  "token_7": 0,
   "req_hari": 0,
-  "model_diguna": 4,
+  "model_diguna": 0,
   "model_tersedia": 4,
-  "connection": 13,
-  "connection_sihat": 13,
+  "connection": 0,
+  "connection_sihat": 0,
   "mm_akaun": 29,
   "mm_claim_hari": 0,
   "mm_pool_minggu": 0,
@@ -21,56 +21,7 @@
   "had_req_min": 0,
   "nota_pangkas": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang."
  },
- "model": [
-  {
-   "model": "MiniMax-M3",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 3,
-   "in_7": 892,
-   "out_7": 36,
-   "ralat": 0,
-   "terakhir": "2026-11-24T18:23:59.436Z",
-   "baki": "tidak dilaporkan"
-  },
-  {
-   "model": "MiniMax-M3.1",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 2,
-   "in_7": 620,
-   "out_7": 21,
-   "ralat": 0,
-   "terakhir": "2026-11-24T18:23:58.691Z",
-   "baki": "tidak dilaporkan"
-  },
-  {
-   "model": "MiniMax-M3.1-flash-preview",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 2,
-   "in_7": 560,
-   "out_7": 17,
-   "ralat": 0,
-   "terakhir": "2026-11-24T18:24:01.682Z",
-   "baki": "tidak dilaporkan"
-  },
-  {
-   "model": "MiniMax-M3.1-preview",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 2,
-   "in_7": 560,
-   "out_7": 30,
-   "ralat": 0,
-   "terakhir": "2026-11-24T18:23:59.740Z",
-   "baki": "tidak dilaporkan"
-  }
- ],
+ "model": [],
  "inventori": [
   {
    "provider": "mma",
@@ -116,125 +67,7 @@
  "provider_kira": {
   "mma": 4
  },
- "connection_guna": [
-  {
-   "conn": "05948ff1-df63-4370-b499-032f47e9bd97",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 404,
-   "nama": "ginevra4cd7bb@7om.arcadehearth.com"
-  },
-  {
-   "conn": "1191667f-5446-43fd-9fc7-d3ba6850a02a",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 216,
-   "nama": "w2drwnxl@ayogiakbar.cv"
-  },
-  {
-   "conn": "35c74940-ee43-4e74-9db9-579c4a451a3d",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 212,
-   "nama": "boztj11ct8f2@euploading.com"
-  },
-  {
-   "conn": "380aec8d-e119-4611-92d6-86e291d0c175",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 344,
-   "nama": "bwreccw9@ayogiakbar.cv"
-  },
-  {
-   "conn": "55a961db-a95e-4186-9bc3-a58fe69f9924",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 340,
-   "nama": "bozm6zvezxxe@euploading.com"
-  },
-  {
-   "conn": "563f5597-b908-466e-bce1-3c02290457f0",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 216,
-   "nama": "h9a3jr6x@ayogiakbar.cv"
-  },
-  {
-   "conn": "589acc9b-2236-4da1-a6e0-f7a0a36463ed",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 216,
-   "nama": "kfnkzu1t@ayogiakbar.cv"
-  },
-  {
-   "conn": "6f9a9987-43d2-41f0-b610-5a7c8a2885cd",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 344,
-   "nama": "nurnlc5v@gienetic-agent.web.id"
-  },
-  {
-   "conn": "95fd8ef7-170b-493e-8c54-f1edd6d1f9fc",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 396,
-   "nama": "boziygw64qi7@euploading.com"
-  },
-  {
-   "conn": "97324c71-02e3-45d9-bad9-bd74879fbf2a",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 340,
-   "nama": "wzy7xxvn@ayogiakbar.cv"
-  },
-  {
-   "conn": "b472bcb0-3a8f-4e6a-8089-ecff0db4688c",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 212,
-   "nama": "bozkt3eu0uvl@euploading.com"
-  },
-  {
-   "conn": "e7467244-89d9-4de0-9eff-c8730c08f808",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 340,
-   "nama": "ew0nnack@gienetic-agent.web.id"
-  },
-  {
-   "conn": "f2c85f6b-5585-4611-acc4-320cb32d1502",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 212,
-   "nama": "lin92wic@ayogiakbar.cv"
-  }
- ],
+ "connection_guna": [],
  "hari": [
   {
    "tarikh": "2026-11-29",
@@ -878,10 +711,10 @@
    {
     "kunci": "minimax",
     "penyedia": "MiniMax",
-    "model": 4,
-    "req_7": 9,
-    "jumlah_7": 2736,
-    "jumlah_30": 2736,
+    "model": 0,
+    "req_7": 0,
+    "jumlah_7": 0,
+    "jumlah_30": 0,
     "jumlah_hari": 0,
     "kuota_jenis": "Kolam mata akaun (claim harian)",
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
@@ -892,10 +725,10 @@
     "baki": "0 mata kolam · 29 akaun belum claim"
    }
   ],
-  "jumlah_7": 2736,
-  "jumlah_30": 2736,
+  "jumlah_7": 0,
+  "jumlah_30": 0,
   "jumlah_hari": 0,
-  "req_7": 9,
+  "req_7": 0,
   "baki_mistral": {
    "baki_tok_min": 0,
    "had_tok_min": 0,
@@ -912,7 +745,7 @@
   },
   "jumlah_models": 12
  },
- "dikemas": "2026-12-02T00:54:02",
+ "dikemas": "2026-12-02T01:09:24",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
