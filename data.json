@@ -1,17 +1,17 @@
 {
- "masa": "2026-11-30 22:24:02 WIB",
- "masa_ringkas": "22:24:02",
+ "masa": "2026-12-01 22:06:36 WIB",
+ "masa_ringkas": "22:06:36",
  "ringkas": {
   "token_hari": 0,
-  "token_7": 5975,
+  "token_7": 2736,
   "req_hari": 0,
   "model_diguna": 4,
   "model_tersedia": 4,
-  "connection": 25,
-  "connection_sihat": 25,
+  "connection": 13,
+  "connection_sihat": 13,
   "mm_akaun": 29,
-  "mm_claim_hari": 29,
-  "mm_pool_minggu": 116000,
+  "mm_claim_hari": 0,
+  "mm_pool_minggu": 0,
   "provider": 1,
   "mistral_akaun": 0,
   "mistral_sihat": 0,
@@ -27,9 +27,9 @@
    "req_hari": 0,
    "in_hari": 0,
    "out_hari": 0,
-   "req_7": 5,
-   "in_7": 1684,
-   "out_7": 110,
+   "req_7": 3,
+   "in_7": 892,
+   "out_7": 36,
    "ralat": 0,
    "terakhir": "2026-11-24T18:23:59.436Z",
    "baki": "tidak dilaporkan"
@@ -39,9 +39,9 @@
    "req_hari": 0,
    "in_hari": 0,
    "out_hari": 0,
-   "req_7": 4,
-   "in_7": 1356,
-   "out_7": 127,
+   "req_7": 2,
+   "in_7": 620,
+   "out_7": 21,
    "ralat": 0,
    "terakhir": "2026-11-24T18:23:58.691Z",
    "baki": "tidak dilaporkan"
@@ -51,9 +51,9 @@
    "req_hari": 0,
    "in_hari": 0,
    "out_hari": 0,
-   "req_7": 4,
-   "in_7": 1248,
-   "out_7": 91,
+   "req_7": 2,
+   "in_7": 560,
+   "out_7": 17,
    "ralat": 0,
    "terakhir": "2026-11-24T18:24:01.682Z",
    "baki": "tidak dilaporkan"
@@ -63,9 +63,9 @@
    "req_hari": 0,
    "in_hari": 0,
    "out_hari": 0,
-   "req_7": 4,
-   "in_7": 1248,
-   "out_7": 111,
+   "req_7": 2,
+   "in_7": 560,
+   "out_7": 30,
    "ralat": 0,
    "terakhir": "2026-11-24T18:23:59.740Z",
    "baki": "tidak dilaporkan"
@@ -136,33 +136,6 @@
    "nama": "w2drwnxl@ayogiakbar.cv"
   },
   {
-   "conn": "18bffdcc-8ba0-4033-820d-769964b73630",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 344,
-   "nama": "wilow4cd73c@7om.arcadehearth.com"
-  },
-  {
-   "conn": "1da60f76-f279-4c09-93f1-6ef6e65e2aad",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 396,
-   "nama": "m04rrh2f@gienetic-agent.web.id"
-  },
-  {
-   "conn": "2788de06-2b50-4ba3-8e9a-02522744c8d7",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 344,
-   "nama": "valeria4cd783@7om.arcadehearth.com"
-  },
-  {
    "conn": "35c74940-ee43-4e74-9db9-579c4a451a3d",
    "req_hari": 0,
    "in_hari": 0,
@@ -179,42 +152,6 @@
    "req_7": 1,
    "in_7": 344,
    "nama": "bwreccw9@ayogiakbar.cv"
-  },
-  {
-   "conn": "3aea84c6-f292-4f5f-a1c9-8a3d03a3938a",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 396,
-   "nama": "bea4cd3bd@7om.arcadehearth.com"
-  },
-  {
-   "conn": "46ee6ce9-4cba-4e61-828a-8ca26ff15292",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 396,
-   "nama": "huto5xut@ayogiakbar.cv"
-  },
-  {
-   "conn": "4bddfb4a-5ae1-4431-8101-d423cde2fbdc",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 344,
-   "nama": "q6p7pc17@ayogiakbar.cv"
-  },
-  {
-   "conn": "50e4d417-dd14-499e-8783-0ae0ebcf0e17",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 344,
-   "nama": "y1dbsvpe@gienetic-agent.web.id"
   },
   {
    "conn": "55a961db-a95e-4186-9bc3-a58fe69f9924",
@@ -244,15 +181,6 @@
    "nama": "kfnkzu1t@ayogiakbar.cv"
   },
   {
-   "conn": "6cdbbca3-855b-43f6-991a-a92656bfcafa",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 344,
-   "nama": "6gl5aper@gienetic-agent.web.id"
-  },
-  {
    "conn": "6f9a9987-43d2-41f0-b610-5a7c8a2885cd",
    "req_hari": 0,
    "in_hari": 0,
@@ -260,15 +188,6 @@
    "req_7": 1,
    "in_7": 344,
    "nama": "nurnlc5v@gienetic-agent.web.id"
-  },
-  {
-   "conn": "8362ab2d-2c0e-4d2c-8034-cb30e95dea1c",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 392,
-   "nama": "eunice4cd43a@7om.arcadehearth.com"
   },
   {
    "conn": "95fd8ef7-170b-493e-8c54-f1edd6d1f9fc",
@@ -298,15 +217,6 @@
    "nama": "bozkt3eu0uvl@euploading.com"
   },
   {
-   "conn": "d769d114-4148-4697-b85d-622461d59a3e",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 396,
-   "nama": "aemx36bs@gienetic-agent.web.id"
-  },
-  {
    "conn": "e7467244-89d9-4de0-9eff-c8730c08f808",
    "req_hari": 0,
    "in_hari": 0,
@@ -316,15 +226,6 @@
    "nama": "ew0nnack@gienetic-agent.web.id"
   },
   {
-   "conn": "ea0db0c6-f863-4834-b05d-4177e39ac42e",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 396,
-   "nama": "bozw72obrm7z@euploading.com"
-  },
-  {
    "conn": "f2c85f6b-5585-4611-acc4-320cb32d1502",
    "req_hari": 0,
    "in_hari": 0,
@@ -332,15 +233,6 @@
    "req_7": 1,
    "in_7": 212,
    "nama": "lin92wic@ayogiakbar.cv"
-  },
-  {
-   "conn": "fb5991e6-b90c-44ae-9fcc-88e8a8cc4658",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 396,
-   "nama": "zyuy7itd@gienetic-agent.web.id"
   }
  ],
  "hari": [
@@ -592,264 +484,264 @@
  "minimax": [
   {
    "emel": "bozm***@euploading.com",
-   "token": "hidup",
-   "uid": "579355255186812930",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozi***@euploading.com",
-   "token": "hidup",
-   "uid": "579355619021701120",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozt***@euploading.com",
-   "token": "hidup",
-   "uid": "579356040763174918",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozw***@euploading.com",
-   "token": "hidup",
-   "uid": "579356460113866754",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozk***@euploading.com",
-   "token": "hidup",
-   "uid": "579356821855825925",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozw***@euploading.com",
-   "token": "hidup",
-   "uid": "579357189947924486",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "ew0n***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579374303446458369",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "kfnk***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579375657472647170",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "w2dr***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579375936700030977",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "lin9***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579376195681538048",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "m04r***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579376537139818505",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "oyxf***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579376776408096772",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "h9a3***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579377058093359112",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "zyuy***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579377285621772296",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "aemx***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579377536315322370",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "huto***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579377765273972739",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "wzy7***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579378049194795014",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "6gl5***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579378645368983553",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bwre***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579378893998931976",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "q6p7***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579379136454868992",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "uhfl***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579379456568344581",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "nurn***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579379743618134025",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "y1db***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579379993384730626",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "oy7c***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579380258653478916",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "rki4***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579380576657240069",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bea4***@7om.arcadehearth.com",
-   "token": "hidup",
-   "uid": "579563989741752320",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "euni***@7om.arcadehearth.com",
-   "token": "hidup",
-   "uid": "579564509650894857",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "wilo***@7om.arcadehearth.com",
-   "token": "hidup",
-   "uid": "579567733283909638",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "vale***@7om.arcadehearth.com",
-   "token": "hidup",
-   "uid": "579568031029157893",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   }
  ],
  "baki": {},
@@ -863,39 +755,18 @@
     "masuk_hari": 0,
     "keluar_hari": 0,
     "jumlah_hari": 0,
-    "req_7": 5,
-    "masuk_7": 1684,
-    "keluar_7": 110,
-    "jumlah_7": 1794,
-    "req_30": 5,
-    "jumlah_30": 1794,
+    "req_7": 3,
+    "masuk_7": 892,
+    "keluar_7": 36,
+    "jumlah_7": 928,
+    "req_30": 3,
+    "jumlah_30": 928,
     "terakhir": "2026-11-24T18:23:59.436Z",
     "kuota_jenis": "Kolam mata akaun (claim harian)",
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
     "boleh": true,
     "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
-    "bahagian": 0.0
-   },
-   {
-    "nama": "MiniMax-M2.7-highspeed",
-    "penyedia": "MiniMax",
-    "penyedia_kunci": "minimax",
-    "req_hari": 0,
-    "masuk_hari": 0,
-    "keluar_hari": 0,
-    "jumlah_hari": 0,
-    "req_7": 4,
-    "masuk_7": 1400,
-    "keluar_7": 113,
-    "jumlah_7": 1513,
-    "req_30": 4,
-    "jumlah_30": 1513,
-    "terakhir": "2026-11-24T18:23:59.241Z",
-    "kuota_jenis": "Kolam mata akaun (claim harian)",
-    "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
-    "boleh": true,
-    "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
-    "bahagian": 0.0
+    "bahagian": 0.9
    },
    {
     "nama": "MiniMax-M3.1",
@@ -905,39 +776,39 @@
     "masuk_hari": 0,
     "keluar_hari": 0,
     "jumlah_hari": 0,
-    "req_7": 4,
-    "masuk_7": 1356,
-    "keluar_7": 127,
-    "jumlah_7": 1483,
-    "req_30": 4,
-    "jumlah_30": 1483,
+    "req_7": 2,
+    "masuk_7": 620,
+    "keluar_7": 21,
+    "jumlah_7": 641,
+    "req_30": 2,
+    "jumlah_30": 641,
     "terakhir": "2026-11-24T18:23:58.691Z",
     "kuota_jenis": "Kolam mata akaun (claim harian)",
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
     "boleh": true,
     "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
-    "bahagian": 0.0
+    "bahagian": 0.6
    },
    {
-    "nama": "MiniMax-M2.5",
+    "nama": "MiniMax-M2.7-highspeed",
     "penyedia": "MiniMax",
     "penyedia_kunci": "minimax",
     "req_hari": 0,
     "masuk_hari": 0,
     "keluar_hari": 0,
     "jumlah_hari": 0,
-    "req_7": 4,
-    "masuk_7": 1344,
-    "keluar_7": 94,
-    "jumlah_7": 1438,
-    "req_30": 4,
-    "jumlah_30": 1438,
-    "terakhir": "2026-11-24T18:23:58.974Z",
+    "req_7": 2,
+    "masuk_7": 608,
+    "keluar_7": 32,
+    "jumlah_7": 640,
+    "req_30": 2,
+    "jumlah_30": 640,
+    "terakhir": "2026-11-24T18:23:59.241Z",
     "kuota_jenis": "Kolam mata akaun (claim harian)",
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
     "boleh": true,
     "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
-    "bahagian": 0.0
+    "bahagian": 0.6
    },
    {
     "nama": "MiniMax-M3.1-preview",
@@ -947,18 +818,18 @@
     "masuk_hari": 0,
     "keluar_hari": 0,
     "jumlah_hari": 0,
-    "req_7": 4,
-    "masuk_7": 1248,
-    "keluar_7": 111,
-    "jumlah_7": 1359,
-    "req_30": 4,
-    "jumlah_30": 1359,
+    "req_7": 2,
+    "masuk_7": 560,
+    "keluar_7": 30,
+    "jumlah_7": 590,
+    "req_30": 2,
+    "jumlah_30": 590,
     "terakhir": "2026-11-24T18:23:59.740Z",
     "kuota_jenis": "Kolam mata akaun (claim harian)",
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
     "boleh": true,
     "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
-    "bahagian": 0.0
+    "bahagian": 0.6
    },
    {
     "nama": "MiniMax-M3.1-flash-preview",
@@ -968,18 +839,39 @@
     "masuk_hari": 0,
     "keluar_hari": 0,
     "jumlah_hari": 0,
-    "req_7": 4,
-    "masuk_7": 1248,
-    "keluar_7": 91,
-    "jumlah_7": 1339,
-    "req_30": 4,
-    "jumlah_30": 1339,
+    "req_7": 2,
+    "masuk_7": 560,
+    "keluar_7": 17,
+    "jumlah_7": 577,
+    "req_30": 2,
+    "jumlah_30": 577,
     "terakhir": "2026-11-24T18:24:01.682Z",
     "kuota_jenis": "Kolam mata akaun (claim harian)",
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
     "boleh": true,
     "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
-    "bahagian": 0.0
+    "bahagian": 0.5
+   },
+   {
+    "nama": "MiniMax-M2.5",
+    "penyedia": "MiniMax",
+    "penyedia_kunci": "minimax",
+    "req_hari": 0,
+    "masuk_hari": 0,
+    "keluar_hari": 0,
+    "jumlah_hari": 0,
+    "req_7": 2,
+    "masuk_7": 552,
+    "keluar_7": 21,
+    "jumlah_7": 573,
+    "req_30": 2,
+    "jumlah_30": 573,
+    "terakhir": "2026-11-24T18:23:58.974Z",
+    "kuota_jenis": "Kolam mata akaun (claim harian)",
+    "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
+    "boleh": true,
+    "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
+    "bahagian": 0.5
    }
   ],
   "penyedia": [
@@ -987,23 +879,23 @@
     "kunci": "minimax",
     "penyedia": "MiniMax",
     "model": 4,
-    "req_7": 17,
-    "jumlah_7": 5975,
-    "jumlah_30": 5975,
+    "req_7": 9,
+    "jumlah_7": 2736,
+    "jumlah_30": 2736,
     "jumlah_hari": 0,
     "kuota_jenis": "Kolam mata akaun (claim harian)",
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
     "boleh": true,
     "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
     "akaun": 29,
-    "sihat": 29,
-    "baki": "116,000 mata kolam · 0 akaun belum claim"
+    "sihat": 0,
+    "baki": "0 mata kolam · 29 akaun belum claim"
    }
   ],
-  "jumlah_7": 5975,
-  "jumlah_30": 5975,
+  "jumlah_7": 2736,
+  "jumlah_30": 2736,
   "jumlah_hari": 0,
-  "req_7": 17,
+  "req_7": 9,
   "baki_mistral": {
    "baki_tok_min": 0,
    "had_tok_min": 0,
@@ -1013,14 +905,14 @@
    "sihat": 0
   },
   "baki_minimax": {
-   "mata_minggu": 116000,
+   "mata_minggu": 0,
    "akaun": 29,
-   "claim_hari": 29,
-   "baki": 0
+   "claim_hari": 0,
+   "baki": 29
   },
-  "jumlah_models": 13
+  "jumlah_models": 12
  },
- "dikemas": "2026-11-30T23:24:02",
+ "dikemas": "2026-12-01T23:06:36",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
