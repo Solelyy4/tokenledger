@@ -1,14 +1,14 @@
 {
- "masa": "2026-12-08 23:39:31 WIB",
- "masa_ringkas": "23:39:31",
+ "masa": "2026-12-09 11:59:39 WIB",
+ "masa_ringkas": "11:59:39",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
   "req_hari": 0,
   "model_diguna": 0,
   "model_tersedia": 4,
-  "connection": 0,
-  "connection_sihat": 0,
+  "connection": 1,
+  "connection_sihat": 1,
   "mm_akaun": 29,
   "mm_claim_hari": 29,
   "mm_pool_minggu": 116000,
@@ -67,13 +67,23 @@
  "provider_kira": {
   "mma": 4
  },
- "connection_guna": [],
+ "connection_guna": [
+  {
+   "conn": "27871b56-1945-46fd-9ef2-b6e052d154cc",
+   "req_hari": 1,
+   "in_hari": 212,
+   "out_hari": 262,
+   "req_7": 1,
+   "in_7": 212,
+   "nama": "ahhq2zcj@gienetic-agent.web.id"
+  }
+ ],
  "hari": [
   {
    "tarikh": "2026-12-09",
-   "req": 3,
-   "masuk": 10576,
-   "keluar": 2597
+   "req": 4,
+   "masuk": 10788,
+   "keluar": 2859
   },
   {
    "tarikh": "2026-11-29",
@@ -599,9 +609,9 @@
    "claim_hari": 29,
    "baki": 0
   },
-  "jumlah_models": 1
+  "jumlah_models": 2
  },
- "dikemas": "2026-12-09T00:39:31",
+ "dikemas": "2026-12-09T12:59:39",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
