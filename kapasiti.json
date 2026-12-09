@@ -1,5 +1,5 @@
 {
- "masa": "2026-12-09 17:25:21",
+ "masa": "2026-12-10 00:26:18",
  "lane": {
   "minimax_pool": {
    "jumlah": 142,
@@ -43,21 +43,8 @@
   }
  },
  "guna_hari_ini": {
-  "jumlah": 13647,
-  "ikut_provider": {
-   "grok-cli": {
-    "req": 1,
-    "masuk": 212,
-    "keluar": 262,
-    "jumlah": 474
-   },
-   "opencode": {
-    "req": 3,
-    "masuk": 10576,
-    "keluar": 2597,
-    "jumlah": 13173
-   }
-  }
+  "jumlah": 0,
+  "ikut_provider": {}
  },
  "siling_harian": {
   "minimax": 1844154,
