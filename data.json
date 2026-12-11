@@ -1,6 +1,6 @@
 {
- "masa": "2026-12-11 23:39:06 WIB",
- "masa_ringkas": "23:39:06",
+ "masa": "2026-12-11 23:54:50 WIB",
+ "masa_ringkas": "23:54:50",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
@@ -10,8 +10,8 @@
   "connection": 0,
   "connection_sihat": 0,
   "mm_akaun": 29,
-  "mm_claim_hari": 3,
-  "mm_pool_minggu": 12000,
+  "mm_claim_hari": 2,
+  "mm_pool_minggu": 8000,
   "provider": 1,
   "mistral_akaun": 0,
   "mistral_sihat": 0,
@@ -156,12 +156,12 @@
   },
   {
    "emel": "lin9***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579376195681538048",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "m04r***@gienetic-agent.web.id",
@@ -219,12 +219,12 @@
   },
   {
    "emel": "wzy7***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579378049194795014",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "6gl5***@gienetic-agent.web.id",
@@ -282,12 +282,12 @@
   },
   {
    "emel": "oy7c***@ayogiakbar.cv",
-   "token": "ralat:HTTPError",
+   "token": "hidup",
    "uid": "579380258653478916",
-   "poin_hari": null,
-   "sudah_claim": null,
-   "hari_ke": null,
-   "poin_minggu": 0
+   "poin_hari": 400,
+   "sudah_claim": true,
+   "hari_ke": 1,
+   "poin_minggu": 4000
   },
   {
    "emel": "rki4***@ayogiakbar.cv",
@@ -352,14 +352,14 @@
    "sihat": 0
   },
   "baki_minimax": {
-   "mata_minggu": 12000,
+   "mata_minggu": 8000,
    "akaun": 29,
-   "claim_hari": 3,
-   "baki": 26
+   "claim_hari": 2,
+   "baki": 27
   },
   "jumlah_models": 2
  },
- "dikemas": "2026-12-12T00:39:06",
+ "dikemas": "2026-12-12T00:54:51",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
