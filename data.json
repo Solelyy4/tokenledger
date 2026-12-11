@@ -1,6 +1,6 @@
 {
- "masa": "2026-12-12 00:24:06 WIB",
- "masa_ringkas": "00:24:06",
+ "masa": "2026-12-12 00:39:51 WIB",
+ "masa_ringkas": "00:39:51",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
@@ -237,12 +237,12 @@
   },
   {
    "emel": "bwre***@ayogiakbar.cv",
-   "token": "ralat:HTTPError",
+   "token": "hidup",
    "uid": "579378893998931976",
-   "poin_hari": null,
-   "sudah_claim": null,
-   "hari_ke": null,
-   "poin_minggu": 0
+   "poin_hari": 400,
+   "sudah_claim": true,
+   "hari_ke": 1,
+   "poin_minggu": 4000
   },
   {
    "emel": "q6p7***@ayogiakbar.cv",
@@ -255,12 +255,12 @@
   },
   {
    "emel": "uhfl***@ayogiakbar.cv",
-   "token": "ralat:HTTPError",
+   "token": "hidup",
    "uid": "579379456568344581",
-   "poin_hari": null,
-   "sudah_claim": null,
-   "hari_ke": null,
-   "poin_minggu": 0
+   "poin_hari": 400,
+   "sudah_claim": true,
+   "hari_ke": 1,
+   "poin_minggu": 4000
   },
   {
    "emel": "nurn***@gienetic-agent.web.id",
@@ -282,12 +282,12 @@
   },
   {
    "emel": "oy7c***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579380258653478916",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "rki4***@ayogiakbar.cv",
@@ -300,12 +300,12 @@
   },
   {
    "emel": "bea4***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579563989741752320",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "euni***@7om.arcadehearth.com",
@@ -359,7 +359,7 @@
   },
   "jumlah_models": 2
  },
- "dikemas": "2026-12-12T01:24:06",
+ "dikemas": "2026-12-12T01:39:51",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
