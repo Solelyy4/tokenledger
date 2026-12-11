@@ -1,17 +1,17 @@
 {
- "masa": "2026-12-09 23:39:40 WIB",
- "masa_ringkas": "23:39:40",
+ "masa": "2026-12-11 23:10:26 WIB",
+ "masa_ringkas": "23:10:26",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
   "req_hari": 0,
   "model_diguna": 0,
-  "model_tersedia": 4,
-  "connection": 1,
-  "connection_sihat": 1,
+  "model_tersedia": 0,
+  "connection": 0,
+  "connection_sihat": 0,
   "mm_akaun": 29,
-  "mm_claim_hari": 29,
-  "mm_pool_minggu": 116000,
+  "mm_claim_hari": 3,
+  "mm_pool_minggu": 12000,
   "provider": 1,
   "mistral_akaun": 0,
   "mistral_sihat": 0,
@@ -22,62 +22,11 @@
   "nota_pangkas": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang."
  },
  "model": [],
- "inventori": [
-  {
-   "provider": "mma",
-   "model": "MiniMax-M3",
-   "nama": "MiniMax-M3 (MiniMax Agent)",
-   "penuh": "mma/MiniMax-M3",
-   "konteks": 1000000,
-   "keluaran": 131072,
-   "visi": true,
-   "taakul": true
-  },
-  {
-   "provider": "mma",
-   "model": "MiniMax-M3.1",
-   "nama": "MiniMax-M3.1 (MiniMax Agent)",
-   "penuh": "mma/MiniMax-M3.1",
-   "konteks": 1000000,
-   "keluaran": 131072,
-   "visi": true,
-   "taakul": true
-  },
-  {
-   "provider": "mma",
-   "model": "MiniMax-M3.1-flash-preview",
-   "nama": "MiniMax-M3.1-flash-preview (MiniMax Agent)",
-   "penuh": "mma/MiniMax-M3.1-flash-preview",
-   "konteks": 1000000,
-   "keluaran": 131072,
-   "visi": true,
-   "taakul": true
-  },
-  {
-   "provider": "mma",
-   "model": "MiniMax-M3.1-preview",
-   "nama": "MiniMax-M3.1-preview (MiniMax Agent)",
-   "penuh": "mma/MiniMax-M3.1-preview",
-   "konteks": 1000000,
-   "keluaran": 131072,
-   "visi": true,
-   "taakul": true
-  }
- ],
+ "inventori": [],
  "provider_kira": {
-  "mma": 4
+  "mma": 0
  },
- "connection_guna": [
-  {
-   "conn": "27871b56-1945-46fd-9ef2-b6e052d154cc",
-   "req_hari": 1,
-   "in_hari": 212,
-   "out_hari": 262,
-   "req_7": 1,
-   "in_7": 212,
-   "nama": "ahhq2zcj@gienetic-agent.web.id"
-  }
- ],
+ "connection_guna": [],
  "hari": [
   {
    "tarikh": "2026-12-09",
@@ -122,289 +71,88 @@
    "keluar": 6995
   }
  ],
- "amaran": [
-  {
-   "nama": "ginevra4cd7bb@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "Pollinations Free",
-   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8892)",
-   "kod": 502,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "Kilo Keyless",
-   "ralat": "[401]: {\"error\":{\"code\":\"INVALID_TOKEN\",\"message\":\"Your authentication token is invalid. Please sign in again.\"},\"error_",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "OVH Keyless",
-   "ralat": "[403]: {\"message\":\"Forbidden: authentication failed.  Please generate a new one at https://kepler.ai.cloud.ovh.net/v1/oa",
-   "kod": 403,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "Kilo Keyless v2",
-   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
-   "kod": 502,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "OVH Keyless v2",
-   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
-   "kod": 502,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "LLM7 Keyless",
-   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
-   "kod": 502,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "figment89showmen@icloud.com",
-   "ralat": "[429]: The usage limit has been reached",
-   "kod": 429,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "valeria4cd783@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "finales_armory_7e@icloud.com",
-   "ralat": "[429]: The usage limit has been reached",
-   "kod": 429,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "wilow4cd73c@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "demand_burly_5j@icloud.com",
-   "ralat": "[429]: The usage limit has been reached",
-   "kod": 429,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "eunice4cd43a@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "folks-oddment.6a@icloud.com",
-   "ralat": "[429]: The usage limit has been reached",
-   "kod": 429,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "bea4cd3bd@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "w2drwnxl@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "kfnkzu1t@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "rki4fxe3@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "oy7cfcj0@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "ew0nnack@gienetic-agent.web.id",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "y1dbsvpe@gienetic-agent.web.id",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "nurnlc5v@gienetic-agent.web.id",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "uhflqycg@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "q6p7pc17@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "bwreccw9@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  }
- ],
+ "amaran": [],
  "minimax": [
   {
    "emel": "bozm***@euploading.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579355255186812930",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozi***@euploading.com",
-   "token": "hidup",
-   "uid": "579355619021701120",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozt***@euploading.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579356040763174918",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozw***@euploading.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579356460113866754",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozk***@euploading.com",
-   "token": "hidup",
-   "uid": "579356821855825925",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bozw***@euploading.com",
-   "token": "hidup",
-   "uid": "579357189947924486",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "ew0n***@gienetic-agent.web.id",
-   "token": "hidup",
-   "uid": "579374303446458369",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "kfnk***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579375657472647170",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "w2dr***@ayogiakbar.cv",
-   "token": "hidup",
-   "uid": "579375936700030977",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "token": "ralat:HTTPError",
+   "uid": null,
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "lin9***@ayogiakbar.cv",
@@ -417,57 +165,57 @@
   },
   {
    "emel": "m04r***@gienetic-agent.web.id",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579376537139818505",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "oyxf***@gienetic-agent.web.id",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579376776408096772",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "h9a3***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579377058093359112",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "zyuy***@gienetic-agent.web.id",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579377285621772296",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "aemx***@gienetic-agent.web.id",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579377536315322370",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "huto***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579377765273972739",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "wzy7***@ayogiakbar.cv",
@@ -480,75 +228,75 @@
   },
   {
    "emel": "6gl5***@gienetic-agent.web.id",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579378645368983553",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bwre***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579378893998931976",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "q6p7***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579379136454868992",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "uhfl***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579379456568344581",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "nurn***@gienetic-agent.web.id",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579379743618134025",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "y1db***@gienetic-agent.web.id",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579379993384730626",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "oy7c***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579380258653478916",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "rki4***@ayogiakbar.cv",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579380576657240069",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "bea4***@7om.arcadehearth.com",
@@ -561,30 +309,30 @@
   },
   {
    "emel": "euni***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579564509650894857",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "wilo***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579567733283909638",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   },
   {
    "emel": "vale***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579568031029157893",
-   "poin_hari": 400,
-   "sudah_claim": true,
-   "hari_ke": 1,
-   "poin_minggu": 4000
+   "poin_hari": null,
+   "sudah_claim": null,
+   "hari_ke": null,
+   "poin_minggu": 0
   }
  ],
  "baki": {},
@@ -604,14 +352,14 @@
    "sihat": 0
   },
   "baki_minimax": {
-   "mata_minggu": 116000,
+   "mata_minggu": 12000,
    "akaun": 29,
-   "claim_hari": 29,
-   "baki": 0
+   "claim_hari": 3,
+   "baki": 26
   },
   "jumlah_models": 2
  },
- "dikemas": "2026-12-10T00:39:40",
+ "dikemas": "2026-12-12T00:10:26",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
