@@ -1,6 +1,6 @@
 {
- "masa": "2026-12-12 22:39:05 WIB",
- "masa_ringkas": "22:39:05",
+ "masa": "2026-12-13 22:41:03 WIB",
+ "masa_ringkas": "22:41:03",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
@@ -359,7 +359,7 @@
   },
   "jumlah_models": 2
  },
- "dikemas": "2026-12-12T23:39:05",
+ "dikemas": "2026-12-13T23:41:03",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
