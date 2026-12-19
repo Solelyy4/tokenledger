@@ -1,14 +1,14 @@
 {
- "masa": "2026-12-19 01:54:36 WIB",
- "masa_ringkas": "01:54:36",
+ "masa": "2026-12-19 20:24:02 WIB",
+ "masa_ringkas": "20:24:02",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
   "req_hari": 0,
   "model_diguna": 0,
   "model_tersedia": 4,
-  "connection": 0,
-  "connection_sihat": 0,
+  "connection": 2,
+  "connection_sihat": 2,
   "mm_akaun": 29,
   "mm_claim_hari": 0,
   "mm_pool_minggu": 0,
@@ -67,8 +67,33 @@
  "provider_kira": {
   "mma": 4
  },
- "connection_guna": [],
+ "connection_guna": [
+  {
+   "conn": "27871b56-1945-46fd-9ef2-b6e052d154cc",
+   "req_hari": 1,
+   "in_hari": 207,
+   "out_hari": 731,
+   "req_7": 1,
+   "in_7": 207,
+   "nama": "ahhq2zcj@gienetic-agent.web.id"
+  },
+  {
+   "conn": "e7467244-89d9-4de0-9eff-c8730c08f808",
+   "req_hari": 1,
+   "in_hari": 391,
+   "out_hari": 10,
+   "req_7": 1,
+   "in_7": 391,
+   "nama": "ew0nnack@gienetic-agent.web.id"
+  }
+ ],
  "hari": [
+  {
+   "tarikh": "2026-12-19",
+   "req": 2,
+   "masuk": 598,
+   "keluar": 741
+  },
   {
    "tarikh": "2026-12-09",
    "req": 4,
@@ -104,12 +129,6 @@
    "req": 294,
    "masuk": 35722676,
    "keluar": 119466
-  },
-  {
-   "tarikh": "2026-11-22",
-   "req": 65,
-   "masuk": 754428,
-   "keluar": 6995
   }
  ],
  "amaran": [
@@ -171,8 +190,8 @@
   },
   {
    "nama": "figment89showmen@icloud.com",
-   "ralat": "[429]: The usage limit has been reached",
-   "kod": 429,
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "kod": 400,
    "rate_limit": null,
    "backoff": 0,
    "ujian": "unavailable"
@@ -187,8 +206,8 @@
   },
   {
    "nama": "finales_armory_7e@icloud.com",
-   "ralat": "[429]: The usage limit has been reached",
-   "kod": 429,
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "kod": 400,
    "rate_limit": null,
    "backoff": 0,
    "ujian": "unavailable"
@@ -203,8 +222,8 @@
   },
   {
    "nama": "demand_burly_5j@icloud.com",
-   "ralat": "[429]: The usage limit has been reached",
-   "kod": 429,
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "kod": 400,
    "rate_limit": null,
    "backoff": 0,
    "ujian": "unavailable"
@@ -219,8 +238,8 @@
   },
   {
    "nama": "folks-oddment.6a@icloud.com",
-   "ralat": "[429]: The usage limit has been reached",
-   "kod": 429,
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "kod": 400,
    "rate_limit": null,
    "backoff": 0,
    "ujian": "unavailable"
@@ -266,14 +285,6 @@
    "ujian": "unavailable"
   },
   {
-   "nama": "ew0nnack@gienetic-agent.web.id",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
    "nama": "y1dbsvpe@gienetic-agent.web.id",
    "ralat": "[401]: {\"error\":\"invalid access token\"}",
    "kod": 401,
@@ -312,12 +323,20 @@
    "rate_limit": null,
    "backoff": 0,
    "ujian": "unavailable"
+  },
+  {
+   "nama": "6gl5aper@gienetic-agent.web.id",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
   }
  ],
  "minimax": [
   {
    "emel": "bozm***@euploading.com",
-   "token": "hidup",
+   "token": "ralat:URLError",
    "uid": "579355255186812930",
    "poin_hari": null,
    "sudah_claim": null,
@@ -542,7 +561,7 @@
   },
   {
    "emel": "bea4***@7om.arcadehearth.com",
-   "token": "ralat:HTTPError",
+   "token": "hidup",
    "uid": "579563989741752320",
    "poin_hari": null,
    "sudah_claim": null,
@@ -579,8 +598,47 @@
  ],
  "baki": {},
  "modal": {
-  "model": [],
-  "penyedia": [],
+  "model": [
+   {
+    "nama": "MiniMax-M2.5",
+    "penyedia": "MiniMax",
+    "penyedia_kunci": "minimax",
+    "req_hari": 1,
+    "masuk_hari": 391,
+    "keluar_hari": 10,
+    "jumlah_hari": 401,
+    "req_7": 1,
+    "masuk_7": 391,
+    "keluar_7": 10,
+    "jumlah_7": 401,
+    "req_30": 1,
+    "jumlah_30": 401,
+    "terakhir": "2026-12-19T08:10:47.727Z",
+    "kuota_jenis": "Kolam mata akaun (claim harian)",
+    "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
+    "boleh": true,
+    "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
+    "bahagian": 29.9
+   }
+  ],
+  "penyedia": [
+   {
+    "kunci": "minimax",
+    "penyedia": "MiniMax",
+    "model": 0,
+    "req_7": 0,
+    "jumlah_7": 0,
+    "jumlah_30": 0,
+    "jumlah_hari": 0,
+    "kuota_jenis": "Kolam mata akaun (claim harian)",
+    "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
+    "boleh": true,
+    "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
+    "akaun": 29,
+    "sihat": 0,
+    "baki": "0 mata kolam · 29 akaun belum claim"
+   }
+  ],
   "jumlah_7": 0,
   "jumlah_30": 0,
   "jumlah_hari": 0,
@@ -599,9 +657,9 @@
    "claim_hari": 0,
    "baki": 29
   },
-  "jumlah_models": 0
+  "jumlah_models": 2
  },
- "dikemas": "2026-12-19T02:54:36",
+ "dikemas": "2026-12-19T21:24:02",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
