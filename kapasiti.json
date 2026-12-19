@@ -1,5 +1,5 @@
 {
- "masa": "2026-12-19 14:46:27",
+ "masa": "2026-12-19 21:46:36",
  "lane": {
   "minimax_pool": {
    "jumlah": 142,
@@ -11,10 +11,7 @@
   "groq": {
    "model": {
     "qwen/qwen3.8-27b": {
-     "kod": 200,
-     "req_hari": 100,
-     "tpm": 8000,
-     "baki_req": 99
+     "kod": "ProxyError"
     },
     "openai/gpt-oss-120b": {
      "kod": 200,
@@ -29,7 +26,7 @@
      "baki_req": 99
     }
    },
-   "req_hari": 300
+   "req_hari": 200
   },
   "pollinations": {
    "lulus": 0,
@@ -43,19 +40,32 @@
   }
  },
  "guna_hari_ini": {
-  "jumlah": 0,
-  "ikut_provider": {}
+  "jumlah": 1339,
+  "ikut_provider": {
+   "anthropic-compatible-5ecd2209-dad0-4557-af88-f9a4f54b6841": {
+    "req": 1,
+    "masuk": 391,
+    "keluar": 10,
+    "jumlah": 401
+   },
+   "grok-cli": {
+    "req": 1,
+    "masuk": 207,
+    "keluar": 731,
+    "jumlah": 938
+   }
+  }
  },
  "siling_harian": {
   "minimax": 1844154,
-  "groq": 75000,
+  "groq": 50000,
   "pollinations": 70000,
-  "jumlah_harian": 1989154,
+  "jumlah_harian": 1964154,
   "asas": {
    "token_per_mata_minimax": 32.5,
    "mata_per_akaun_hari": 400,
    "akaun_minimax": 142,
-   "req_per_hari_groq": 300,
+   "req_per_hari_groq": 200,
    "token_per_req_groq": 250
   }
  }
