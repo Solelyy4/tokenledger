@@ -1,6 +1,6 @@
 {
- "masa": "2026-12-22 21:09:03 WIB",
- "masa_ringkas": "21:09:03",
+ "masa": "2026-12-22 21:24:52 WIB",
+ "masa_ringkas": "21:24:52",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
@@ -336,8 +336,8 @@
  "minimax": [
   {
    "emel": "bozm***@euploading.com",
-   "token": "hidup",
-   "uid": "579355255186812930",
+   "token": "ralat:URLError",
+   "uid": null,
    "poin_hari": null,
    "sudah_claim": null,
    "hari_ke": null,
@@ -570,7 +570,7 @@
   },
   {
    "emel": "euni***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579564509650894857",
    "poin_hari": null,
    "sudah_claim": null,
@@ -659,7 +659,7 @@
   },
   "jumlah_models": 3
  },
- "dikemas": "2026-12-22T22:09:03",
+ "dikemas": "2026-12-22T22:24:52",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
