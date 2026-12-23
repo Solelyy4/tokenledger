@@ -1,6 +1,6 @@
 {
- "masa": "2026-12-23 16:09:06 WIB",
- "masa_ringkas": "16:09:06",
+ "masa": "2026-12-23 16:24:42 WIB",
+ "masa_ringkas": "16:24:42",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
@@ -300,7 +300,7 @@
   },
   {
    "emel": "bea4***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579563989741752320",
    "poin_hari": null,
    "sudah_claim": null,
@@ -309,8 +309,8 @@
   },
   {
    "emel": "euni***@7om.arcadehearth.com",
-   "token": "ralat:URLError",
-   "uid": null,
+   "token": "ralat:HTTPError",
+   "uid": "579564509650894857",
    "poin_hari": null,
    "sudah_claim": null,
    "hari_ke": null,
@@ -318,7 +318,7 @@
   },
   {
    "emel": "wilo***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579567733283909638",
    "poin_hari": null,
    "sudah_claim": null,
@@ -327,7 +327,7 @@
   },
   {
    "emel": "vale***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579568031029157893",
    "poin_hari": null,
    "sudah_claim": null,
@@ -398,7 +398,7 @@
   },
   "jumlah_models": 3
  },
- "dikemas": "2026-12-23T17:09:06",
+ "dikemas": "2026-12-23T17:24:42",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
