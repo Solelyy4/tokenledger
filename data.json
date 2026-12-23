@@ -1,14 +1,14 @@
 {
- "masa": "2026-12-22 22:39:02 WIB",
- "masa_ringkas": "22:39:02",
+ "masa": "2026-12-23 15:48:43 WIB",
+ "masa_ringkas": "15:48:43",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
   "req_hari": 0,
   "model_diguna": 0,
-  "model_tersedia": 4,
-  "connection": 2,
-  "connection_sihat": 2,
+  "model_tersedia": 0,
+  "connection": 0,
+  "connection_sihat": 0,
   "mm_akaun": 29,
   "mm_claim_hari": 0,
   "mm_pool_minggu": 0,
@@ -22,71 +22,11 @@
   "nota_pangkas": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang."
  },
  "model": [],
- "inventori": [
-  {
-   "provider": "mma",
-   "model": "MiniMax-M3",
-   "nama": "MiniMax-M3 (MiniMax Agent)",
-   "penuh": "mma/MiniMax-M3",
-   "konteks": 1000000,
-   "keluaran": 131072,
-   "visi": true,
-   "taakul": true
-  },
-  {
-   "provider": "mma",
-   "model": "MiniMax-M3.1",
-   "nama": "MiniMax-M3.1 (MiniMax Agent)",
-   "penuh": "mma/MiniMax-M3.1",
-   "konteks": 1000000,
-   "keluaran": 131072,
-   "visi": true,
-   "taakul": true
-  },
-  {
-   "provider": "mma",
-   "model": "MiniMax-M3.1-flash-preview",
-   "nama": "MiniMax-M3.1-flash-preview (MiniMax Agent)",
-   "penuh": "mma/MiniMax-M3.1-flash-preview",
-   "konteks": 1000000,
-   "keluaran": 131072,
-   "visi": true,
-   "taakul": true
-  },
-  {
-   "provider": "mma",
-   "model": "MiniMax-M3.1-preview",
-   "nama": "MiniMax-M3.1-preview (MiniMax Agent)",
-   "penuh": "mma/MiniMax-M3.1-preview",
-   "konteks": 1000000,
-   "keluaran": 131072,
-   "visi": true,
-   "taakul": true
-  }
- ],
+ "inventori": [],
  "provider_kira": {
-  "mma": 4
+  "mma": 0
  },
- "connection_guna": [
-  {
-   "conn": "27871b56-1945-46fd-9ef2-b6e052d154cc",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 207,
-   "nama": "ahhq2zcj@gienetic-agent.web.id"
-  },
-  {
-   "conn": "e7467244-89d9-4de0-9eff-c8730c08f808",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 1,
-   "in_7": 391,
-   "nama": "ew0nnack@gienetic-agent.web.id"
-  }
- ],
+ "connection_guna": [],
  "hari": [
   {
    "tarikh": "2026-12-19",
@@ -131,208 +71,7 @@
    "keluar": 119466
   }
  ],
- "amaran": [
-  {
-   "nama": "ginevra4cd7bb@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "Pollinations Free",
-   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8892)",
-   "kod": 502,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "Kilo Keyless",
-   "ralat": "[401]: {\"error\":{\"code\":\"INVALID_TOKEN\",\"message\":\"Your authentication token is invalid. Please sign in again.\"},\"error_",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "OVH Keyless",
-   "ralat": "[403]: {\"message\":\"Forbidden: authentication failed.  Please generate a new one at https://kepler.ai.cloud.ovh.net/v1/oa",
-   "kod": 403,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "Kilo Keyless v2",
-   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
-   "kod": 502,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "OVH Keyless v2",
-   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
-   "kod": 502,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "LLM7 Keyless",
-   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
-   "kod": 502,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "figment89showmen@icloud.com",
-   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
-   "kod": 400,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "valeria4cd783@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "finales_armory_7e@icloud.com",
-   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
-   "kod": 400,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "wilow4cd73c@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "demand_burly_5j@icloud.com",
-   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
-   "kod": 400,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "eunice4cd43a@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "folks-oddment.6a@icloud.com",
-   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
-   "kod": 400,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "bea4cd3bd@7om.arcadehearth.com",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "w2drwnxl@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "kfnkzu1t@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "rki4fxe3@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "oy7cfcj0@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "y1dbsvpe@gienetic-agent.web.id",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "nurnlc5v@gienetic-agent.web.id",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "uhflqycg@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "q6p7pc17@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "bwreccw9@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "6gl5aper@gienetic-agent.web.id",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  }
- ],
+ "amaran": [],
  "minimax": [
   {
    "emel": "bozm***@euploading.com",
@@ -570,8 +309,8 @@
   },
   {
    "emel": "euni***@7om.arcadehearth.com",
-   "token": "hidup",
-   "uid": "579564509650894857",
+   "token": "ralat:URLError",
+   "uid": null,
    "poin_hari": null,
    "sudah_claim": null,
    "hari_ke": null,
@@ -659,7 +398,7 @@
   },
   "jumlah_models": 3
  },
- "dikemas": "2026-12-22T23:39:02",
+ "dikemas": "2026-12-23T16:48:43",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
