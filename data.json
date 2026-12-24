@@ -1,6 +1,6 @@
 {
- "masa": "2026-12-25 00:24:02 WIB",
- "masa_ringkas": "00:24:02",
+ "masa": "2026-12-25 00:39:32 WIB",
+ "masa_ringkas": "00:39:32",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
@@ -70,11 +70,11 @@
  "connection_guna": [
   {
    "conn": "27871b56-1945-46fd-9ef2-b6e052d154cc",
-   "req_hari": 3,
-   "in_hari": 727,
-   "out_hari": 2131,
-   "req_7": 4,
-   "in_7": 934,
+   "req_hari": 4,
+   "in_hari": 5365,
+   "out_hari": 2809,
+   "req_7": 5,
+   "in_7": 5572,
    "nama": "ahhq2zcj@gienetic-agent.web.id"
   },
   {
@@ -90,9 +90,9 @@
  "hari": [
   {
    "tarikh": "2026-12-25",
-   "req": 3,
-   "masuk": 727,
-   "keluar": 2131
+   "req": 16,
+   "masuk": 21803,
+   "keluar": 4633
   },
   {
    "tarikh": "2026-12-19",
@@ -561,7 +561,7 @@
   },
   {
    "emel": "bea4***@7om.arcadehearth.com",
-   "token": "ralat:HTTPError",
+   "token": "hidup",
    "uid": "579563989741752320",
    "poin_hari": null,
    "sudah_claim": null,
@@ -570,7 +570,7 @@
   },
   {
    "emel": "euni***@7om.arcadehearth.com",
-   "token": "ralat:HTTPError",
+   "token": "hidup",
    "uid": "579564509650894857",
    "poin_hari": null,
    "sudah_claim": null,
@@ -579,7 +579,7 @@
   },
   {
    "emel": "wilo***@7om.arcadehearth.com",
-   "token": "ralat:HTTPError",
+   "token": "hidup",
    "uid": "579567733283909638",
    "poin_hari": null,
    "sudah_claim": null,
@@ -588,7 +588,7 @@
   },
   {
    "emel": "vale***@7om.arcadehearth.com",
-   "token": "ralat:HTTPError",
+   "token": "hidup",
    "uid": "579568031029157893",
    "poin_hari": null,
    "sudah_claim": null,
@@ -618,7 +618,7 @@
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
     "boleh": true,
     "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
-    "bahagian": 2.7
+    "bahagian": 1.0
    }
   ],
   "penyedia": [
@@ -657,9 +657,9 @@
    "claim_hari": 0,
    "baki": 29
   },
-  "jumlah_models": 3
+  "jumlah_models": 4
  },
- "dikemas": "2026-12-25T01:24:02",
+ "dikemas": "2026-12-25T01:39:32",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
