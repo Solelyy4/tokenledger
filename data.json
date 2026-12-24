@@ -1,14 +1,14 @@
 {
- "masa": "2026-12-25 00:09:06 WIB",
- "masa_ringkas": "00:09:06",
+ "masa": "2026-12-25 00:24:02 WIB",
+ "masa_ringkas": "00:24:02",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
   "req_hari": 0,
   "model_diguna": 0,
-  "model_tersedia": 0,
-  "connection": 0,
-  "connection_sihat": 0,
+  "model_tersedia": 4,
+  "connection": 2,
+  "connection_sihat": 2,
   "mm_akaun": 29,
   "mm_claim_hari": 0,
   "mm_pool_minggu": 0,
@@ -22,12 +22,78 @@
   "nota_pangkas": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang."
  },
  "model": [],
- "inventori": [],
+ "inventori": [
+  {
+   "provider": "mma",
+   "model": "MiniMax-M3",
+   "nama": "MiniMax-M3 (MiniMax Agent)",
+   "penuh": "mma/MiniMax-M3",
+   "konteks": 1000000,
+   "keluaran": 131072,
+   "visi": true,
+   "taakul": true
+  },
+  {
+   "provider": "mma",
+   "model": "MiniMax-M3.1",
+   "nama": "MiniMax-M3.1 (MiniMax Agent)",
+   "penuh": "mma/MiniMax-M3.1",
+   "konteks": 1000000,
+   "keluaran": 131072,
+   "visi": true,
+   "taakul": true
+  },
+  {
+   "provider": "mma",
+   "model": "MiniMax-M3.1-flash-preview",
+   "nama": "MiniMax-M3.1-flash-preview (MiniMax Agent)",
+   "penuh": "mma/MiniMax-M3.1-flash-preview",
+   "konteks": 1000000,
+   "keluaran": 131072,
+   "visi": true,
+   "taakul": true
+  },
+  {
+   "provider": "mma",
+   "model": "MiniMax-M3.1-preview",
+   "nama": "MiniMax-M3.1-preview (MiniMax Agent)",
+   "penuh": "mma/MiniMax-M3.1-preview",
+   "konteks": 1000000,
+   "keluaran": 131072,
+   "visi": true,
+   "taakul": true
+  }
+ ],
  "provider_kira": {
-  "mma": 0
+  "mma": 4
  },
- "connection_guna": [],
+ "connection_guna": [
+  {
+   "conn": "27871b56-1945-46fd-9ef2-b6e052d154cc",
+   "req_hari": 3,
+   "in_hari": 727,
+   "out_hari": 2131,
+   "req_7": 4,
+   "in_7": 934,
+   "nama": "ahhq2zcj@gienetic-agent.web.id"
+  },
+  {
+   "conn": "e7467244-89d9-4de0-9eff-c8730c08f808",
+   "req_hari": 0,
+   "in_hari": 0,
+   "out_hari": 0,
+   "req_7": 1,
+   "in_7": 391,
+   "nama": "ew0nnack@gienetic-agent.web.id"
+  }
+ ],
  "hari": [
+  {
+   "tarikh": "2026-12-25",
+   "req": 3,
+   "masuk": 727,
+   "keluar": 2131
+  },
   {
    "tarikh": "2026-12-19",
    "req": 5,
@@ -63,15 +129,210 @@
    "req": 20,
    "masuk": 18099,
    "keluar": 3373
-  },
-  {
-   "tarikh": "2026-11-23",
-   "req": 294,
-   "masuk": 35722676,
-   "keluar": 119466
   }
  ],
- "amaran": [],
+ "amaran": [
+  {
+   "nama": "ginevra4cd7bb@7om.arcadehearth.com",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "Pollinations Free",
+   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8892)",
+   "kod": 502,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "Kilo Keyless",
+   "ralat": "[401]: {\"error\":{\"code\":\"INVALID_TOKEN\",\"message\":\"Your authentication token is invalid. Please sign in again.\"},\"error_",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "OVH Keyless",
+   "ralat": "[403]: {\"message\":\"Forbidden: authentication failed.  Please generate a new one at https://kepler.ai.cloud.ovh.net/v1/oa",
+   "kod": 403,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "Kilo Keyless v2",
+   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
+   "kod": 502,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "OVH Keyless v2",
+   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
+   "kod": 502,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "LLM7 Keyless",
+   "ralat": "[502]: fetch failed (cause: ECONNREFUSED: connect ECONNREFUSED 127.0.0.1:8894)",
+   "kod": 502,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "figment89showmen@icloud.com",
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "kod": 400,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "valeria4cd783@7om.arcadehearth.com",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "finales_armory_7e@icloud.com",
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "kod": 400,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "wilow4cd73c@7om.arcadehearth.com",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "demand_burly_5j@icloud.com",
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "kod": 400,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "eunice4cd43a@7om.arcadehearth.com",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "folks-oddment.6a@icloud.com",
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "kod": 400,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "bea4cd3bd@7om.arcadehearth.com",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "w2drwnxl@ayogiakbar.cv",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "kfnkzu1t@ayogiakbar.cv",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "rki4fxe3@ayogiakbar.cv",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "oy7cfcj0@ayogiakbar.cv",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "ew0nnack@gienetic-agent.web.id",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "y1dbsvpe@gienetic-agent.web.id",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "nurnlc5v@gienetic-agent.web.id",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "uhflqycg@ayogiakbar.cv",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "q6p7pc17@ayogiakbar.cv",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "bwreccw9@ayogiakbar.cv",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  }
+ ],
  "minimax": [
   {
    "emel": "bozm***@euploading.com",
@@ -357,7 +618,7 @@
     "boleh_tambah": "Boleh — tuntut mata harian / beli kredit",
     "boleh": true,
     "cara_tambah": "Tambah akaun (claim mata) atau beli kredit di platform MiniMax.",
-    "bahagian": 3.3
+    "bahagian": 2.7
    }
   ],
   "penyedia": [
@@ -398,7 +659,7 @@
   },
   "jumlah_models": 3
  },
- "dikemas": "2026-12-25T01:09:06",
+ "dikemas": "2026-12-25T01:24:02",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
