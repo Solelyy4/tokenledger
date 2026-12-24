@@ -1,5 +1,5 @@
 {
- "masa": "2026-12-24 13:41:16",
+ "masa": "2026-12-24 22:39:57",
  "lane": {
   "minimax_pool": {
    "jumlah": 142,
@@ -14,19 +14,19 @@
      "kod": 200,
      "req_hari": 100,
      "tpm": 8000,
-     "baki_req": 99
+     "baki_req": 96
     },
     "openai/gpt-oss-120b": {
      "kod": 200,
      "req_hari": 100,
      "tpm": 8000,
-     "baki_req": 99
+     "baki_req": 96
     },
     "openai/gpt-oss-20b": {
      "kod": 200,
      "req_hari": 100,
      "tpm": 8000,
-     "baki_req": 99
+     "baki_req": 96
     }
    },
    "req_hari": 300
