@@ -1,12 +1,12 @@
 {
- "masa": "2026-12-24 22:39:57",
+ "masa": "2026-12-26 22:58:23",
  "lane": {
   "minimax_pool": {
    "jumlah": 142,
-   "aktif": 142,
-   "panggilan": 675,
-   "masuk": 140146,
-   "keluar": 359112
+   "aktif": 103,
+   "panggilan": 736,
+   "masuk": 166019,
+   "keluar": 374805
   },
   "groq": {
    "model": {
@@ -14,19 +14,19 @@
      "kod": 200,
      "req_hari": 100,
      "tpm": 8000,
-     "baki_req": 96
+     "baki_req": 99
     },
     "openai/gpt-oss-120b": {
      "kod": 200,
      "req_hari": 100,
      "tpm": 8000,
-     "baki_req": 96
+     "baki_req": 99
     },
     "openai/gpt-oss-20b": {
      "kod": 200,
      "req_hari": 100,
      "tpm": 8000,
-     "baki_req": 96
+     "baki_req": 99
     }
    },
    "req_hari": 300
@@ -47,14 +47,14 @@
   "ikut_provider": {}
  },
  "siling_harian": {
-  "minimax": 1844154,
+  "minimax": 1337661,
   "groq": 75000,
   "pollinations": 70000,
-  "jumlah_harian": 1989154,
+  "jumlah_harian": 1482661,
   "asas": {
    "token_per_mata_minimax": 32.5,
    "mata_per_akaun_hari": 400,
-   "akaun_minimax": 142,
+   "akaun_minimax": 103,
    "req_per_hari_groq": 300,
    "token_per_req_groq": 250
   }
