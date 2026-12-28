@@ -1,6 +1,6 @@
 {
- "masa": "2026-12-28 19:09:37 WIB",
- "masa_ringkas": "19:09:37",
+ "masa": "2026-12-28 19:24:02 WIB",
+ "masa_ringkas": "19:24:02",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
@@ -70,20 +70,20 @@
  "connection_guna": [
   {
    "conn": "27871b56-1945-46fd-9ef2-b6e052d154cc",
-   "req_hari": 0,
-   "in_hari": 0,
-   "out_hari": 0,
-   "req_7": 4,
-   "in_7": 5365,
+   "req_hari": 1,
+   "in_hari": 256,
+   "out_hari": 372,
+   "req_7": 5,
+   "in_7": 5621,
    "nama": "ahhq2zcj@gienetic-agent.web.id"
   }
  ],
  "hari": [
   {
    "tarikh": "2026-12-28",
-   "req": 8,
-   "masuk": 2449,
-   "keluar": 1790
+   "req": 25,
+   "masuk": 45679,
+   "keluar": 3047
   },
   {
    "tarikh": "2026-12-25",
@@ -129,6 +129,14 @@
    "kod": 401,
    "rate_limit": null,
    "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "Pollinations Free",
+   "ralat": "[401]: {\"error\":\"API key required for remote API access\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 1,
    "ujian": "unavailable"
   },
   {
@@ -181,8 +189,8 @@
   },
   {
    "nama": "figment89showmen@icloud.com",
-   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
-   "kod": 400,
+   "ralat": "[401]: {\n  \"error\": {\n    \"message\": \"Encountered invalidated oauth token for user, failing request\",\n    \"type\": null,\n",
+   "kod": 401,
    "rate_limit": null,
    "backoff": 0,
    "ujian": "unavailable"
@@ -197,7 +205,7 @@
   },
   {
    "nama": "finales_armory_7e@icloud.com",
-   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"inva",
    "kod": 400,
    "rate_limit": null,
    "backoff": 0,
@@ -213,7 +221,7 @@
   },
   {
    "nama": "demand_burly_5j@icloud.com",
-   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"inva",
    "kod": 400,
    "rate_limit": null,
    "backoff": 0,
@@ -229,7 +237,7 @@
   },
   {
    "nama": "folks-oddment.6a@icloud.com",
-   "ralat": "[400]: {\"detail\":\"The 'gpt-6.1-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"in",
+   "ralat": "[400]: {\"detail\":\"The 'gpt-6-sol' model is not supported when using Codex with a ChatGPT account.\",\"error\":{\"type\":\"inva",
    "kod": 400,
    "rate_limit": null,
    "backoff": 0,
@@ -309,14 +317,6 @@
   },
   {
    "nama": "q6p7pc17@ayogiakbar.cv",
-   "ralat": "[401]: {\"error\":\"invalid access token\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "bwreccw9@ayogiakbar.cv",
    "ralat": "[401]: {\"error\":\"invalid access token\"}",
    "kod": 401,
    "rate_limit": null,
@@ -609,9 +609,9 @@
    "claim_hari": 0,
    "baki": 29
   },
-  "jumlah_models": 3
+  "jumlah_models": 6
  },
- "dikemas": "2026-12-28T20:09:37",
+ "dikemas": "2026-12-28T20:24:02",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
