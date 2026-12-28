@@ -1,5 +1,5 @@
 {
- "masa": "2026-12-28 16:09:14",
+ "masa": "2026-12-28 22:10:10",
  "lane": {
   "minimax_pool": {
    "jumlah": 142,
@@ -32,7 +32,7 @@
    "req_hari": 300
   },
   "pollinations": {
-   "lulus": 0,
+   "lulus": 1,
    "bilangan": 6,
    "token": 0,
    "token_per_saat": 0.0,
@@ -43,8 +43,27 @@
   }
  },
  "guna_hari_ini": {
-  "jumlah": 0,
-  "ikut_provider": {}
+  "jumlah": 92496,
+  "ikut_provider": {
+   "codex": {
+    "req": 21,
+    "masuk": 83645,
+    "keluar": 3246,
+    "jumlah": 86891
+   },
+   "grok-cli": {
+    "req": 1,
+    "masuk": 256,
+    "keluar": 372,
+    "jumlah": 628
+   },
+   "openai-compatible-chat-7712d6f1-5f80-4d58-a844-c576466921fb": {
+    "req": 14,
+    "masuk": 3068,
+    "keluar": 1909,
+    "jumlah": 4977
+   }
+  }
  },
  "siling_harian": {
   "minimax": 1337661,
