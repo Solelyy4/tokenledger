@@ -1,6 +1,6 @@
 {
- "masa": "2026-12-28 21:09:02 WIB",
- "masa_ringkas": "21:09:02",
+ "masa": "2026-12-28 21:24:32 WIB",
+ "masa_ringkas": "21:24:32",
  "ringkas": {
   "token_hari": 0,
   "token_7": 0,
@@ -129,14 +129,6 @@
    "kod": 401,
    "rate_limit": null,
    "backoff": 0,
-   "ujian": "unavailable"
-  },
-  {
-   "nama": "Pollinations Free",
-   "ralat": "[401]: {\"error\":\"API key required for remote API access\"}",
-   "kod": 401,
-   "rate_limit": null,
-   "backoff": 1,
    "ujian": "unavailable"
   },
   {
@@ -317,6 +309,14 @@
   },
   {
    "nama": "bwreccw9@ayogiakbar.cv",
+   "ralat": "[401]: {\"error\":\"invalid access token\"}",
+   "kod": 401,
+   "rate_limit": null,
+   "backoff": 0,
+   "ujian": "unavailable"
+  },
+  {
+   "nama": "6gl5aper@gienetic-agent.web.id",
    "ralat": "[401]: {\"error\":\"invalid access token\"}",
    "kod": 401,
    "rate_limit": null,
@@ -552,7 +552,7 @@
   },
   {
    "emel": "bea4***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579563989741752320",
    "poin_hari": null,
    "sudah_claim": null,
@@ -561,7 +561,7 @@
   },
   {
    "emel": "euni***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579564509650894857",
    "poin_hari": null,
    "sudah_claim": null,
@@ -570,7 +570,7 @@
   },
   {
    "emel": "wilo***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579567733283909638",
    "poin_hari": null,
    "sudah_claim": null,
@@ -579,7 +579,7 @@
   },
   {
    "emel": "vale***@7om.arcadehearth.com",
-   "token": "hidup",
+   "token": "ralat:HTTPError",
    "uid": "579568031029157893",
    "poin_hari": null,
    "sudah_claim": null,
@@ -611,7 +611,7 @@
   },
   "jumlah_models": 6
  },
- "dikemas": "2026-12-28T22:09:02",
+ "dikemas": "2026-12-28T22:24:32",
  "sumber": "laptop BOZ (9router SQLite + API penyedia)",
  "nota": "Ditapis kepada model MiniMax sahaja (arahan BOZ, 19 Nov 2026). Angka token sejarah kekal dalam graf harian termasuk penyedia yang telah dibuang. Snapshot berkala. Bila laptop aktif, halaman ini automatik bertukar ke mod LANGSUNG dari pelayan setempat."
 }
